@@ -16,6 +16,7 @@ cd /config
     cat >> /config/configuration.yaml <<EOF
 
 http:
+  server_host: 0.0.0.0
   use_x_forwarded_for: true
   trusted_proxies:
     - ::1
