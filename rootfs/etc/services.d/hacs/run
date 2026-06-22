@@ -7,7 +7,7 @@ set -o pipefail
 readonly CONFIG_FILE="/config/configuration.yaml"
 readonly HACS_COMPONENTS_DIR="/hacs/custom_components"
 readonly CONFIG_BACKUP="${CONFIG_FILE}.bak"
-readonly HA_SERVICE_PATH="/run/s6/service/homeassistant"
+readonly HA_SERVICE_PATH="/run/s6/legacy-services/home-assistant"
 
 readonly WAIT_FILE_TIMEOUT=300    # 等待配置文件出现的超时时间（秒）
 readonly RESTART_TIMEOUT=120     # 等待HA重启完成的超时时间（秒）
@@ -28,7 +28,6 @@ readonly REQUIRED_COMPONENTS=(
     "midea_ac"
     "terncy"
     "ai_conversation"
-    "zhixiangquanwu"
 )
 
 # 全局变更标记：仅当有实际修改时才会重启HA
